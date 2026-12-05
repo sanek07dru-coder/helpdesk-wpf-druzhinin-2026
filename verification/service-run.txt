@@ -1,0 +1,29 @@
+PASS TC-01 Создание заявки
+PASS TC-02 Назначение исполнителя
+PASS TC-03 New → InProgress
+PASS TC-04 InProgress → Resolved
+PASS TC-05 Resolved → Closed
+PASS TC-06 New → Cancelled
+PASS TC-07 InProgress → Cancelled
+PASS TC-08 Запрет Closed → New
+PASS TC-09 Несуществующий исполнитель
+PASS TC-10 Пустой заголовок
+PASS TC-11 Неизвестный приоритет
+PASS TC-12 Описание 2001 символ
+PASS TC-13 Описание 0 символов
+PASS TC-14 Описание 1 символов
+PASS TC-15 Описание 2000 символов
+PASS TC-16 SLA Critical 239 минут
+PASS TC-17 SLA Critical 240 минут
+PASS TC-18 SLA Critical 241 минут
+PASS TC-19 Запрет удаления назначенного сотрудника
+PASS TC-20 Мягкое удаление свободного сотрудника
+PASS TC-21 Добавление комментария
+PASS TC-22 Фильтры и период
+PASS TC-23 Количество заявок в отчёте
+PASS TC-24 Несуществующий ID заявки
+PASS EX-01 История перехода и UTC
+PASS EX-02 Уникальность инвентарного номера
+PASS EX-03 Пустая статистика
+PASS EX-04 Максимальная дата периода после исправления
+TOTAL 28

@@ -1,0 +1,61 @@
+  HelpDesk.Core -> C:\Users\Ketov\Documents\Codex\2026-12-05\files-mentioned-by-the-user-7\work\report\RedGreen\HelpDesk.Core\bin\Debug\net8.0\HelpDesk.Core.dll
+  HelpDesk.Tests.Unit -> C:\Users\Ketov\Documents\Codex\2026-12-05\files-mentioned-by-the-user-7\work\report\RedGreen\HelpDesk.Tests.Unit\bin\Debug\net8.0\HelpDesk.Tests.Unit.dll
+Тестовый запуск для C:\Users\Ketov\Documents\Codex\2026-12-05\files-mentioned-by-the-user-7\work\report\RedGreen\HelpDesk.Tests.Unit\bin\Debug\net8.0\HelpDesk.Tests.Unit.dll (.NETCoreApp,Version=v8.0)
+Версия VSTest 17.11.2 (x64)
+
+Запуск выполнения тестов; подождите...
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.34)
+[xUnit.net 00:00:00.09]   Discovering: HelpDesk.Tests.Unit
+[xUnit.net 00:00:00.12]   Discovered:  HelpDesk.Tests.Unit
+[xUnit.net 00:00:00.13]   Starting:    HelpDesk.Tests.Unit
+  Пройден HelpDesk.Tests.Unit.SlaCalculatorTests.CalculateSlaDeadline_KnownPriority_AddsExpectedHours(priority: High, hours: 8) [2 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Closed, to: Cancelled, expected: False) [4 ms]
+  Пройден HelpDesk.Tests.Unit.SlaCalculatorTests.CalculateSlaDeadline_KnownPriority_AddsExpectedHours(priority: Critical, hours: 4) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: New, to: Resolved, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.SlaCalculatorTests.CalculateSlaDeadline_KnownPriority_AddsExpectedHours(priority: Normal, hours: 24) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.SlaCalculatorTests.CalculateSlaDeadline_KnownPriority_AddsExpectedHours(priority: Low, hours: 72) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: InProgress, to: Resolved, expected: True) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Resolved, to: Resolved, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: New, to: Closed, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: New, to: InProgress, expected: True) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Resolved, to: InProgress, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: New, to: New, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Resolved, to: New, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: InProgress, to: Closed, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Closed, to: Resolved, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Resolved, to: Closed, expected: True) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Resolved, to: Cancelled, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Cancelled, to: Resolved, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Cancelled, to: InProgress, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Closed, to: InProgress, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: InProgress, to: Cancelled, expected: True) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Closed, to: Closed, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Cancelled, to: Closed, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Cancelled, to: Cancelled, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Cancelled, to: New, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: InProgress, to: InProgress, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: Closed, to: New, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.SlaCalculatorTests.IsOverdue_CriticalBoundary_ReportsStrictOverdue(minutes: 240, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: New, to: Cancelled, expected: True) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.StatusTransitionValidatorTests.IsTransitionAllowed_StatusPair_MatchesMatrix(from: InProgress, to: New, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.SlaCalculatorTests.IsOverdue_CriticalBoundary_ReportsStrictOverdue(minutes: 241, expected: True) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.SlaCalculatorTests.IsOverdue_CriticalBoundary_ReportsStrictOverdue(minutes: 239, expected: False) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.GetStatisticsAsync_ResolvedHistory_UsesTimeOfResolution [12 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.CreateTicketAsync_ValidDescription_PersistsText(length: 2000) [3 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.CreateTicketAsync_ValidDescription_PersistsText(length: 0) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.CreateTicketAsync_ValidDescription_PersistsText(length: 1) [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.ChangeStatusAsync_NewToInProgress_SendsHistoryToRepository [3 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.ChangeStatusAsync_ClosedToNew_RejectsTransition [8 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.CreateTicketAsync_ValidInput_UsesUtcClock [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.CreateTicketAsync_DescriptionTooLong_ReportsLengthLimit [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.GetOverdueTicketsAsync_MixedTickets_ReturnsOnlyOpenAndPastDeadline [6 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.CreateTicketAsync_UnknownPriority_ReportsInvalidPriority [< 1 ms]
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.ChangeStatusAsync_MissingTicket_ReportsNotFound [< 1 ms]
+[xUnit.net 00:00:00.19]   Finished:    HelpDesk.Tests.Unit
+  Пройден HelpDesk.Tests.Unit.TicketServiceTests.CreateTicketAsync_EmptyTitle_ReportsRequiredTitle [< 1 ms]
+
+Тестовый запуск выполнен.
+Всего тестов: 44
+     Пройдено: 44
+ Общее время: 0,5124 Секунды
