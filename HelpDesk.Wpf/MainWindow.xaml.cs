@@ -137,7 +137,8 @@ public partial class MainWindow : Window
             throw new DomainException("Введите корректные даты периода.");
         if (FromDate.SelectedDate > ToDate.SelectedDate) throw new DomainException("Конец периода раньше начала.");
         var start = FromDate.SelectedDate is { } first ? new DateTimeOffset(first).ToUniversalTime() : (DateTimeOffset?)null;
-        var end = ToDate.SelectedDate is { } last ? new DateTimeOffset(last.AddDays(1)).ToUniversalTime() : (DateTimeOffset?)null;
+        var end = ToDate.SelectedDate is { } last && last.Date < DateTime.MaxValue.Date
+            ? new DateTimeOffset(last.AddDays(1)).ToUniversalTime() : (DateTimeOffset?)null;
         await using var session = new Session();
         var rows = await session.Tickets.ListAsync(new TicketFilter(
             Ui.Value(StatusFilter) as Status?, Ui.Value(PriorityFilter) as Priority?,
