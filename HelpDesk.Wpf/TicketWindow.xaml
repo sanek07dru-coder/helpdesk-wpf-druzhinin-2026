@@ -1,0 +1,79 @@
+<Window x:Class="HelpDesk.Wpf.TicketWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" Title="Карточка заявки" Width="900" Height="820"
+        MinWidth="650" MinHeight="550" WindowStartupLocation="CenterOwner">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="24">
+            <TextBlock x:Name="PageTitle" Text="Карточка заявки" Style="{StaticResource Heading}"/>
+            <TextBlock x:Name="StatusLine" Style="{StaticResource Note}" d:Text="Новая · Высокий"/>
+            <TextBlock x:Name="TicketInfo" Style="{StaticResource Note}" d:Text="Автор, оборудование и дата создания"/>
+            <TextBlock x:Name="SlaInfo" Style="{StaticResource Note}" d:Text="Срок SLA"/>
+            <TextBlock x:Name="DescriptionText" Style="{StaticResource Note}" d:Text="Описание заявки"/>
+            <Button Content="Редактировать заявку" Click="Edit_Click" HorizontalAlignment="Left"/>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Исполнитель" Style="{StaticResource Subheading}"/>
+                    <TextBlock x:Name="CurrentAssignee" Style="{StaticResource Note}" d:Text="Сейчас: не назначен"/>
+                    <Label Content="Назначить сотрудника" Target="{Binding ElementName=AssigneeInput}"/>
+                    <ComboBox x:Name="AssigneeInput" DisplayMemberPath="Label" SelectedValuePath="Value"/>
+                    <Button Content="Сохранить назначение" Click="Assign_Click" HorizontalAlignment="Left"/>
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Смена статуса" Style="{StaticResource Subheading}"/>
+                    <TextBlock x:Name="TerminalStatus" Text="Достигнут конечный статус." Visibility="Collapsed"
+                               Style="{StaticResource Note}"/>
+                    <StackPanel x:Name="StatusForm">
+                        <Label Content="Новый статус" Target="{Binding ElementName=NextStatusInput}"/>
+                        <ComboBox x:Name="NextStatusInput" DisplayMemberPath="Label" SelectedValuePath="Value"/>
+                        <Label Content="Кто изменил" Target="{Binding ElementName=ActorInput}"/>
+                        <ComboBox x:Name="ActorInput" DisplayMemberPath="Label" SelectedValuePath="Value"/>
+                        <Button Content="Изменить статус" Click="ChangeStatus_Click" HorizontalAlignment="Left"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="История статусов" Style="{StaticResource Subheading}"/>
+                    <TextBlock x:Name="EmptyHistory" Text="Статус ещё не менялся." Style="{StaticResource Note}"/>
+                    <ItemsControl x:Name="HistoryItems">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Margin="0,0,0,12">
+                                    <TextBlock Text="{Binding Transition}" FontWeight="SemiBold"/>
+                                    <TextBlock Text="{Binding Details}" Foreground="#52676B" TextWrapping="Wrap"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Комментарии" Style="{StaticResource Subheading}"/>
+                    <TextBlock x:Name="EmptyComments" Text="Комментариев пока нет." Style="{StaticResource Note}"/>
+                    <ItemsControl x:Name="CommentItems">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Margin="0,0,0,16">
+                                    <TextBlock Text="{Binding Heading}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                                    <TextBlock Text="{Binding Body}" TextWrapping="Wrap" Margin="0,4,0,0"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <Label Content="Автор комментария" Target="{Binding ElementName=CommentAuthorInput}"/>
+                    <ComboBox x:Name="CommentAuthorInput" DisplayMemberPath="Label" SelectedValuePath="Value"/>
+                    <Label Content="Комментарий" Target="{Binding ElementName=CommentInput}"/>
+                    <TextBox x:Name="CommentInput" AcceptsReturn="True" TextWrapping="Wrap" Height="90"
+                             MaxLength="2000" VerticalScrollBarVisibility="Auto"/>
+                    <Button Content="Добавить комментарий" Click="Comment_Click" HorizontalAlignment="Left"/>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

@@ -1,0 +1,50 @@
+<Application x:Class="HelpDesk.Wpf.App"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" StartupUri="MainWindow.xaml">
+ <Application.Resources>
+  <Style x:Key="Heading" TargetType="TextBlock">
+   <Setter Property="FontSize" Value="23"/><Setter Property="FontWeight" Value="SemiBold"/>
+   <Setter Property="Margin" Value="0,0,0,16"/><Setter Property="TextWrapping" Value="Wrap"/>
+  </Style>
+  <Style x:Key="Subheading" TargetType="TextBlock" BasedOn="{StaticResource Heading}">
+   <Setter Property="FontSize" Value="18"/>
+  </Style>
+  <Style x:Key="Note" TargetType="TextBlock">
+   <Setter Property="TextWrapping" Value="Wrap"/><Setter Property="Margin" Value="0,0,0,12"/>
+   <Setter Property="Foreground" Value="#52676B"/>
+  </Style>
+  <Style x:Key="Card" TargetType="Border">
+   <Setter Property="Background" Value="White"/><Setter Property="Padding" Value="20"/>
+   <Setter Property="BorderBrush" Value="#DBE4E3"/><Setter Property="BorderThickness" Value="1"/>
+   <Setter Property="CornerRadius" Value="10"/><Setter Property="Margin" Value="0,0,0,16"/>
+  </Style>
+  <Style TargetType="Window">
+   <Setter Property="FontFamily" Value="Segoe UI"/><Setter Property="FontSize" Value="14"/>
+   <Setter Property="Background" Value="#F2F6F5"/><Setter Property="Foreground" Value="#172A2B"/>
+  </Style>
+  <Style TargetType="Button">
+   <Setter Property="Padding" Value="14,8"/><Setter Property="Margin" Value="0,0,8,8"/>
+   <Setter Property="Background" Value="#00644F"/><Setter Property="Foreground" Value="White"/>
+   <Setter Property="BorderThickness" Value="0"/><Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="MinHeight" Value="35"/>
+  </Style>
+  <Style TargetType="TextBox">
+   <Setter Property="Padding" Value="8,6"/><Setter Property="Margin" Value="0,0,0,12"/>
+   <Setter Property="BorderBrush" Value="#B8CAC7"/>
+  </Style>
+  <Style TargetType="ComboBox">
+   <Setter Property="Padding" Value="7,6"/><Setter Property="MinHeight" Value="34"/>
+   <Setter Property="Margin" Value="0,0,0,12"/>
+  </Style>
+  <Style TargetType="DataGrid">
+   <Setter Property="AutoGenerateColumns" Value="False"/><Setter Property="IsReadOnly" Value="True"/>
+   <Setter Property="CanUserAddRows" Value="False"/><Setter Property="SelectionMode" Value="Single"/>
+   <Setter Property="GridLinesVisibility" Value="Horizontal"/><Setter Property="HeadersVisibility" Value="Column"/>
+   <Setter Property="RowHeight" Value="38"/><Setter Property="ColumnHeaderHeight" Value="40"/>
+   <Setter Property="BorderBrush" Value="#DBE4E3"/><Setter Property="Background" Value="White"/>
+   <Setter Property="AlternatingRowBackground" Value="#F6FAF8"/>
+   <Setter Property="HorizontalGridLinesBrush" Value="#E3ECE8"/>
+  </Style>
+  <Style TargetType="TabItem"><Setter Property="Padding" Value="18,10"/></Style>
+ </Application.Resources>
+</Application>

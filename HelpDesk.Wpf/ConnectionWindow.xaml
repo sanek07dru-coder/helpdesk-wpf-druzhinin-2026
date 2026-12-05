@@ -1,0 +1,34 @@
+<Window x:Class="HelpDesk.Wpf.ConnectionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Подключение PostgreSQL" Width="560" Height="620" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="24">
+        <TextBlock Text="Подключение PostgreSQL" Style="{StaticResource Heading}"/>
+        <TextBlock Text="Укажите базу с таблицами из database/schema.sql." Style="{StaticResource Note}"/>
+        <Grid>
+            <Grid.ColumnDefinitions><ColumnDefinition Width="3*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+            <StackPanel Margin="0,0,12,0">
+                <Label Content="Сервер" Target="{Binding ElementName=HostInput}"/>
+                <TextBox x:Name="HostInput" Text="localhost"/>
+            </StackPanel>
+            <StackPanel Grid.Column="1">
+                <Label Content="Порт" Target="{Binding ElementName=PortInput}"/>
+                <TextBox x:Name="PortInput" Text="5432"/>
+            </StackPanel>
+        </Grid>
+        <Label Content="Имя базы" Target="{Binding ElementName=DatabaseInput}"/>
+        <TextBox x:Name="DatabaseInput" Text="helpdesk"/>
+        <Label Content="Пользователь" Target="{Binding ElementName=UserInput}"/>
+        <TextBox x:Name="UserInput" Text="postgres"/>
+        <Label Content="Пароль" Target="{Binding ElementName=PasswordInput}"/>
+        <PasswordBox x:Name="PasswordInput" Padding="8,6" Margin="0,0,0,16"/>
+        <TextBlock Text="Настройки сохраняются в локальный appsettings.Development.json, исключённый из Git."
+                   Style="{StaticResource Note}"/>
+        <TextBlock x:Name="ConnectionError" Foreground="#A22141" TextWrapping="Wrap" Margin="0,0,0,12"/>
+        <WrapPanel>
+            <Button Content="Проверить и подключить" Click="Connect_Click" IsDefault="True"/>
+            <Button Content="Отмена" IsCancel="True"/>
+        </WrapPanel>
+    </StackPanel>
+</Window>

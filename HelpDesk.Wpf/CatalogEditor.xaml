@@ -1,0 +1,19 @@
+<Window x:Class="HelpDesk.Wpf.CatalogEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Новый сотрудник" Width="520" Height="460" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="24">
+        <TextBlock x:Name="PageTitle" Text="Новый сотрудник" Style="{StaticResource Heading}"/>
+        <Label x:Name="FirstLabel" Content="ФИО" Target="{Binding ElementName=FirstInput}"/>
+        <TextBox x:Name="FirstInput" MaxLength="150"/>
+        <Label x:Name="SecondLabel" Content="Должность" Target="{Binding ElementName=SecondInput}"/>
+        <TextBox x:Name="SecondInput" MaxLength="120"/>
+        <Label Content="Подразделение" Target="{Binding ElementName=DepartmentInput}"/>
+        <TextBox x:Name="DepartmentInput" MaxLength="120"/>
+        <WrapPanel>
+            <Button Content="Добавить" Click="Save_Click" IsDefault="True"/>
+            <Button Content="Отмена" IsCancel="True"/>
+        </WrapPanel>
+    </StackPanel>
+</Window>
