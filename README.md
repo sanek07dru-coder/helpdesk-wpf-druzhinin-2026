@@ -5,7 +5,7 @@ WPF-приложение на .NET 8 с PostgreSQL и Entity Framework Core (Npg
 ## Открытие в Visual Studio
 
 Откройте HelpDesk.Wpf.sln из этой папки. Стартовый проект — HelpDesk.Wpf.
-Для запуска нажмите F5. На этом компьютере global.json и Properties/launchSettings.json указывают на локальный .NET SDK 8.0.428 в папке Codex/work/dotnet8. При переносе проекта на другой компьютер установите .NET SDK 8 и измените эти пути.
+Установите .NET SDK 8.0.428 (x64) и компонент Visual Studio «Разработка классических приложений .NET». Для запуска нажмите F5. Решение использует установленный в системе SDK; путей к папке Codex в конфигурации запуска нет.
 
 ## Окна XAML
 
@@ -40,8 +40,6 @@ Scaffold-DbContext "Host=localhost;Port=5432;Database=helpdesk;Username=postgres
 ## Проверка
 
 ```powershell
-$env:DOTNET_ROOT = (Get-Content global.json | ConvertFrom-Json).sdk.paths[0]
-$env:DOTNET_ROOT_X64 = $env:DOTNET_ROOT
 dotnet build HelpDesk.Wpf.sln
 dotnet test HelpDesk.Wpf.sln
 ```

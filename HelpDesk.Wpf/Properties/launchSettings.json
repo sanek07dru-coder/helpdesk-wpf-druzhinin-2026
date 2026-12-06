@@ -1,10 +1,6 @@
 {
   "profiles": {
     "HelpDesk.Wpf": {
-      "environmentVariables": {
-        "DOTNET_ROOT_X64": "C:\\Users\\Ketov\\Documents\\Codex\\2026-12-05\\files-mentioned-by-the-user-7\\work\\dotnet8",
-        "DOTNET_ROOT": "C:\\Users\\Ketov\\Documents\\Codex\\2026-12-05\\files-mentioned-by-the-user-7\\work\\dotnet8"
-      },
       "commandName": "Project"
     }
   }
